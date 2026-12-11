@@ -1,14 +1,12 @@
-# hvac-leadpilot
-AI Lead Management for HVAC
 HVAC LeadPilot
 
-Affordable lead management for independent HVAC contractors.
+Affordable AI-assisted lead management for independent HVAC contractors.
 
-Built by Growth Bridge Solutions USA.
+A product by Growth Bridge Solutions USA.
 
 Our Mission
 
-Help small HVAC businesses organize customer inquiries, follow up on estimates, and manage leads efficiently.
+Help small HVAC businesses organize customer inquiries, follow up on estimates, and manage leads more efficiently.
 
 Problems We Aim to Solve
 
@@ -30,6 +28,7 @@ Planned Features
 Development Roadmap
 
 - [x] Create GitHub repository
+- [x] Document initial product concept
 - [ ] Research HVAC business problems
 - [ ] Design the first prototype
 - [ ] Test with HVAC business owners
@@ -42,8 +41,10 @@ Early planning and prototype development. Features are planned, not yet implemen
 Our Principles
 
 - Affordable technology
-- Customer privacy
+- Customer privacy and data protection
 - Human oversight
-- Honest AI use
+- Honest and transparent AI use
+
+---
 
 Created by Growth Bridge Solutions USA.
